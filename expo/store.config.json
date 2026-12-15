@@ -1,0 +1,35 @@
+{
+  "configVersion": 0,
+  "apple": {
+    "info": {
+      "en-US": {
+        "title": "CaféConnect",
+        "subtitle": "Find Plans, Meet Locals",
+        "description": "Meet people who share your interests, one plan at a time.\n\nCaféConnect helps you find communities that fit your tastes and the plans they organise near you. Browse by topic, atmosphere, location, language and more, then join the ones that feel right.\n\nDiscover communities\nFilter by topics, community type, atmosphere and practical preferences. Communities you join are kept together in one place, so they are easy to find again.\n\nSee what's on\nEach community has its own plans, members and activity. Check who is going, read about the plan and meet your host. Mark a plan as interested to come back to it later, or join with a slide to confirm.\n\nFind plans that suit you\nFilter plans by activity type, date, neighbourhood and how near they are. Recurring plans are clearly marked, and a calendar keeps what you have joined in view.\n\nStay in the loop\nTurn on notifications to hear whenever a community posts a new plan. Browse posts, see pinned updates, and sort or filter members and activity to find what matters.\n\nShare a community or a plan with friends and make the next meetup a good one.",
+        "keywords": [
+          "meetup",
+          "friends",
+          "events",
+          "social",
+          "groups",
+          "local",
+          "calendar",
+          "neighbourhood",
+          "hobby",
+          "join",
+          "people"
+        ],
+        "promoText": ""
+      }
+    }
+  },
+  "play": {
+    "info": {
+      "en-US": {
+        "title": "CaféConnect: Communities",
+        "shortDescription": "Join local communities, discover plans and meet people who share your interests.",
+        "fullDescription": "CaféConnect is a social app for finding local communities and the plans they organise. Whether you want to meet new people, try a new activity or join a regular get-together, it gives you a simple way to see what is happening around you.\n\nDiscover communities that fit you\nBrowse and search communities, then narrow the list with filters for topics, community type, atmosphere, practical preferences, location, language and how you can join. Sort the results to suit you. Communities you join are saved in one place so you can return to them quickly.\n\nExplore plans and activity\nEvery community page brings together its upcoming plans, its members and its latest activity. Read the details of a plan, see who is going, meet the host and check the price per person where one is shown. Recurring plans are clearly marked, and pinned posts keep key updates at the top.\n\nFind the right plan\nFilter plans by activity type, date, location, distance, neighbourhood, how you join and who is organising. If you are not ready to commit, mark a plan as interested and decide later. When you are ready, confirm with a simple slide.\n\nGet notified\nTurn on alerts to hear whenever a new plan is posted in a community you care about. A calendar view keeps the plans you have joined in sight.\n\nConnect with members\nLook through the member list, filter by role or origin, and sort to find people who share your interests. You can also share communities and plans with friends in a tap.\n\nDownload CaféConnect to find your people and your next plan."
+      }
+    }
+  }
+}
